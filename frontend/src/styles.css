@@ -1,0 +1,12 @@
+/* estilo simples para layout de chatbot */
+.chatbot-root{ display:flex; justify-content:center; padding:24px; }
+.chat-window{ width:720px; border-radius:12px; box-shadow:0 6px 18px rgba(0,0,0,0.12); padding:12px; background:#fff; }
+.header{ font-weight:700; padding:8px 12px; border-bottom:1px solid #eee; }
+.messages{ min-height:320px; padding:12px; }
+.composer{ display:flex; gap:8px; padding:12px; border-top:1px solid #eee; }
+.composer input{ flex:1; padding:8px; border-radius:6px; border:1px solid #ddd; }
+.composer button{ padding:8px 12px; border-radius:6px; cursor:pointer; }
+.card{ border:1px solid #f0f0f0; padding:10px; margin-bottom:10px; border-radius:8px; }
+.title{ font-weight:600; margin-bottom:6px; }
+.snippet{ font-size:14px; color:#333; }
+.link{ display:inline-block; margin-top:8px; }
